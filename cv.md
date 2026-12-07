@@ -207,25 +207,25 @@ permalink: /cv/
 </section>
 
 <section class="section">
-<h2 class="section-title">Student Supervision</h2>
+<h2 class="section-title">Student Supervision & Mentoring</h2>
 <div class="cv-section">
   <div class="cv-item">
     <div class="cv-item-header">
       <span class="cv-item-title">Pablo Frutos Rull (MSc student)</span>
-      <span class="cv-item-date">2026</span>
+      <span class="cv-item-date">CEA · 2026</span>
     </div>
-    <p class="cv-item-subtitle">Co-supervised with Marguerite Pierre & François Lanusse</p>
+    <p class="cv-item-subtitle">Technical support; supervised by Marguerite Pierre & François Lanusse</p>
     <p class="cv-item-description">
-      Project: Mapping baryon properties into dark matter haloes. Now a PhD student at LIRA, Observatoire de Paris.
+      Project: Using halo trees to map baryons onto dark matter haloes. Now a PhD student at LIRA, Observatoire de Paris.
     </p>
   </div>
 
   <div class="cv-item">
     <div class="cv-item-header">
       <span class="cv-item-title">Sylvain Heutier (MSc student)</span>
-      <span class="cv-item-date">2025</span>
+      <span class="cv-item-date">CEA · 2025</span>
     </div>
-    <p class="cv-item-subtitle">Co-supervised with Marguerite Pierre & François Lanusse</p>
+    <p class="cv-item-subtitle">Technical support; supervised by Marguerite Pierre & François Lanusse</p>
     <p class="cv-item-description">
       Project: Transformer architecture for cluster classification. Now a PhD student at the IAP.
     </p>
@@ -233,19 +233,19 @@ permalink: /cv/
 
   <div class="cv-item">
     <div class="cv-item-header">
-      <span class="cv-item-title">Marios Kouzis (undergraduate)</span>
-      <span class="cv-item-date">2023</span>
+      <span class="cv-item-title">Marios Kouzis (BSc student)</span>
+      <span class="cv-item-date">NOA · 2023</span>
     </div>
     <p class="cv-item-subtitle">Co-supervised with Antonis Georgakakis</p>
     <p class="cv-item-description">
-      Project: Incidence of AGN in Abell clusters (3-month research programme, National Observatory of Athens). Now an ESR in the TALES EU Doctoral Network.
+      Project: Incidence of AGN in Abell clusters (3-month research programme, National Observatory of Athens). Now a PhD student in the TALES EU Doctoral Network.
     </p>
   </div>
 
   <div class="cv-item">
     <div class="cv-item-header">
-      <span class="cv-item-title">Antonis Fokas (BSc thesis)</span>
-      <span class="cv-item-date">2023</span>
+      <span class="cv-item-title">Antonis Fokas (BSc student)</span>
+      <span class="cv-item-date">NOA · 2023</span>
     </div>
     <p class="cv-item-subtitle">Co-supervised with Antonis Georgakakis</p>
     <p class="cv-item-description">
